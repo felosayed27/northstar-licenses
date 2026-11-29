@@ -1,5 +1,5 @@
 {
-  "enabled": false,
+  "enabled": true,
   "expires": "2026-12-31",
   "warn_days": 7,
   "grace_days": 14,
